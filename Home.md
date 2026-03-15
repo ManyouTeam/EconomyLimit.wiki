@@ -1,5 +1,3 @@
-# EconomyLimit
-
 ## Introduction
 
 `EconomyLimit` is an earning limit plugin built around the `Vault` economy API.  
