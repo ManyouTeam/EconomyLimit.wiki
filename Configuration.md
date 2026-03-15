@@ -91,3 +91,21 @@ rules:
 - `WORLD`
 - `PLAYER`
 - `OP`
+
+## Language-Based Rule Names
+
+```yml
+rules:
+  daily:
+    name: "Daily earnings"
+  weekly:
+    name: "Weekly earnings"
+```
+
+If your rule uses:
+
+```yml
+display-name: "{lang:rules.daily.name}"
+```
+
+then different players can see different rule names depending on their selected language.
