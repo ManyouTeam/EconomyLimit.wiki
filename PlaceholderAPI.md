@@ -1,7 +1,5 @@
 ## PlaceholderAPI
 
-**This feature require server install PREMIUM version of UltimateShop or MythicTotem or MythicPrefixes or MythicChanger to active!**
-
 `EconomyLimit` includes built-in `PlaceholderAPI` expansion support.  
 If `PlaceholderAPI` is installed, the plugin will automatically register its placeholders without requiring a separate expansion download.
 
